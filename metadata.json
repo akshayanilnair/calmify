@@ -1,0 +1,6 @@
+{
+  "name": "Calmify",
+  "description": "A modern, AI-powered mental wellness platform for mood tracking, quick calm exercises, AI journaling, and personalized wellness programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
